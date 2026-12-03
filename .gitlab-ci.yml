@@ -1,0 +1,29 @@
+image: node:22
+
+variables:
+  npm_config_cache: $CI_PROJECT_DIR/.npm
+
+cache:
+  key:
+    files:
+      - package-lock.json
+  paths:
+    - .npm/
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+checks:
+  script:
+    - npm ci --no-audit --no-fund
+    - npm run typecheck
+    - npm run lint
+    - npm run test:unit -- --reporter=default --reporter=junit --outputFile.junit=test-results/unit.xml
+    - npm run demo:build
+  artifacts:
+    when: always
+    expire_in: 7 days
+    reports:
+      junit: test-results/unit.xml

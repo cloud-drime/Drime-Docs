@@ -1,0 +1,72 @@
+<!doctype html>
+<!--
+  Copyright (C) 2026 DRIME SAS
+
+  Part of the Drime Docs engine host, a modified version of ONLYOFFICE Docs Community Edition, based on the original
+  ONLYOFFICE software developed by Ascensio System SIA. Modified by DRIME SAS in 2026: spreadsheet engine host page
+  replacing the web-apps user interface layer.
+
+  This program is a free software product. You can redistribute it and/or modify it under the terms of the GNU Affero
+  General Public License (AGPL) version 3 as published by the Free Software Foundation, together with the additional
+  terms provided in the LICENSE file. It is distributed WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the NOTICE file.
+
+  SPDX-License-Identifier: AGPL-3.0-only
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spreadsheet engine</title>
+    <link rel="preload" href="/sdkjs/cell/sdk-all.js" as="script" />
+    <link rel="preload" href="/sdkjs/common/libfont/engine/fonts.js" as="script" />
+    <link rel="preload" href="/sdkjs/common/libfont/engine/fonts.wasm" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="/sdkjs/common/Charts/ChartStyles.js" as="script" />
+    <link rel="stylesheet" href="/sdkjs/cell/css/main.css" />
+    <link rel="stylesheet" href="../../../host.css" />
+    <link rel="stylesheet" href="../../../host-cell.css" />
+  </head>
+  <body>
+    <div id="formula-strip">
+      <div id="ce-cell-content"><div id="ce-scroll-content" contenteditable="true" spellcheck="false"></div></div>
+    </div>
+    <div id="editor_sdk"></div>
+    <script src="/web-apps/vendor/jquery/jquery.min.js"></script>
+    <script src="/web-apps/vendor/xregexp/xregexp-all-min.js"></script>
+    <script src="/web-apps/vendor/socketio/socket.io.min.js"></script>
+    <script src="/sdkjs/common/AllFonts.js"></script>
+    <script src="/sdkjs/cell/sdk-all-min.js"></script>
+    <script src="../../../palette.js"></script>
+    <script src="../../../defaults.js"></script>
+    <script src="../../../glyphs.js"></script>
+    <script src="../../../look-cell.js"></script>
+    <script src="../../../emoji.js"></script>
+    <script src="../../../embedders.js"></script>
+    <script src="../../../engine-methods.js"></script>
+    <script src="../../../bridge.js"></script>
+    <script src="../../../large-files.js"></script>
+    <script src="../../../image-load.js"></script>
+    <script src="../../../crop-look.js"></script>
+    <script src="../../../charts.js"></script>
+    <script src="../../../host-commands/cell/formula.js"></script>
+    <script src="../../../host-commands/cell/sheets.js"></script>
+    <script src="../../../host-commands/cell/file.js"></script>
+    <script src="../../../host-commands/open-password.js"></script>
+    <script src="../../../host-commands/cell/cells.js"></script>
+    <script src="../../../host-commands/cell/context.js"></script>
+    <script src="../../../host-commands/cell/view.js"></script>
+    <script src="../../../host-commands/cell/review.js"></script>
+    <script src="../../../host-commands/cell/focus.js"></script>
+    <script src="../../../host-commands/cell/touch.js"></script>
+    <script src="../../../host-commands/cell/data.js"></script>
+    <script src="../../../host-commands/cell/protect-import.js"></script>
+    <script src="../../../host-commands/cell/charts.js"></script>
+    <script src="../../../host-commands/fonts.js"></script>
+    <script src="../../../host-commands/patterns.js"></script>
+    <script src="../../../host-commands/cell/format.js"></script>
+    <script src="../../../host-commands/cell/insert.js"></script>
+    <script src="../../../host-commands/undo-group.js"></script>
+    <script src="../../../host-commands/assistant-core.js"></script>
+    <script src="../../../host-commands/cell/assistant.js"></script>
+  </body>
+</html>

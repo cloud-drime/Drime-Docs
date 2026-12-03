@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  Copyright (C) 2026 DRIME SAS
+
+  Part of the Drime Docs engine host, a modified version of ONLYOFFICE Docs Community Edition, based on the original
+  ONLYOFFICE software developed by Ascensio System SIA. Modified by DRIME SAS in 2026: presentation engine host page
+  replacing the web-apps user interface layer.
+
+  This program is a free software product. You can redistribute it and/or modify it under the terms of the GNU Affero
+  General Public License (AGPL) version 3 as published by the Free Software Foundation, together with the additional
+  terms provided in the LICENSE file. It is distributed WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the NOTICE file.
+
+  SPDX-License-Identifier: AGPL-3.0-only
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Presentation engine</title>
+    <link rel="preload" href="/sdkjs/slide/sdk-all.js" as="script" />
+    <link rel="preload" href="/sdkjs/common/libfont/engine/fonts.js" as="script" />
+    <link rel="preload" href="/sdkjs/common/libfont/engine/fonts.wasm" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="/sdkjs/common/Charts/ChartStyles.js" as="script" />
+    <link rel="stylesheet" href="../../../host.css" />
+  </head>
+  <body>
+    <div id="editor_sdk"></div>
+    <script src="/web-apps/vendor/jquery/jquery.min.js"></script>
+    <script src="/web-apps/vendor/xregexp/xregexp-all-min.js"></script>
+    <script src="/web-apps/vendor/socketio/socket.io.min.js"></script>
+    <script src="/sdkjs/common/AllFonts.js"></script>
+    <script src="/sdkjs/slide/sdk-all-min.js"></script>
+    <script src="../../../palette.js"></script>
+    <script src="../../../defaults.js"></script>
+    <script src="../../../glyphs.js"></script>
+    <script src="../../../look-slide.js"></script>
+    <script src="../../../emoji.js"></script>
+    <script src="../../../embedders.js"></script>
+    <script src="../../../engine-methods.js"></script>
+    <script src="../../../bridge.js"></script>
+    <script src="../../../large-files.js"></script>
+    <script src="../../../image-load.js"></script>
+    <script src="../../../crop-look.js"></script>
+    <script src="../../../host-commands/slide/themes.js"></script>
+    <script src="../../../charts.js"></script>
+    <script src="../../../host-commands/fonts.js"></script>
+    <script src="../../../host-commands/patterns.js"></script>
+    <script src="../../../host-commands/slide/file.js"></script>
+    <script src="../../../host-commands/open-password.js"></script>
+    <script src="../../../host-commands/slide/slides.js"></script>
+    <script src="../../../host-commands/slide/background.js"></script>
+    <script src="../../../host-commands/slide/text.js"></script>
+    <script src="../../../host-commands/slide/context.js"></script>
+    <script src="../../../host-commands/slide/view.js"></script>
+    <script src="../../../host-commands/slide/insert.js"></script>
+    <script src="../../../host-commands/slide/objects.js"></script>
+    <script src="../../../host-commands/slide/placeholders.js"></script>
+    <script src="../../../host-commands/slide/marks.js"></script>
+    <script src="../../../host-commands/slide/present.js"></script>
+    <script src="../../../host-commands/gifs.js"></script>
+    <script src="../../../host-commands/slide/videos.js"></script>
+    <script src="../../../host-commands/slide/links.js"></script>
+    <script src="../../../host-commands/undo-group.js"></script>
+    <script src="../../../host-commands/slide/motion.js"></script>
+    <script src="../../../host-commands/slide/focus.js"></script>
+    <script src="../../../host-commands/slide/drag.js"></script>
+    <script src="../../../host-commands/slide/notes.js"></script>
+    <script src="../../../host-commands/slide/review.js"></script>
+    <script src="../../../frame-editor.js"></script>
+    <script src="../../../host-commands/slide/charts.js"></script>
+    <script src="../../../host-commands/assistant-core.js"></script>
+    <script src="../../../host-commands/slide/assistant.js"></script>
+  </body>
+</html>

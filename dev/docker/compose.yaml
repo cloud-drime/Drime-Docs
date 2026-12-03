@@ -1,0 +1,16 @@
+name: drime-docs
+
+services:
+  documentserver:
+    image: onlyoffice/documentserver:10.0.0@sha256:ca17889f10b11141cc6441836aebdd2835cf3e1b49681b2fd6e155c94b7850b3
+    ports:
+      - 127.0.0.1:8100:80
+    environment:
+      JWT_ENABLED: "true"
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET to the secret the harness uses}
+      ALLOW_PRIVATE_IP_ADDRESS: "true"
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    volumes:
+      - ../../engine-host/public:/var/www/onlyoffice/documentserver/drime-engine:ro
+      - ./engine-host.conf:/etc/onlyoffice/documentserver/nginx/includes/ds-engine-host.conf:ro

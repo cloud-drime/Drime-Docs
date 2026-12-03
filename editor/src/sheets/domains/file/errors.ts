@@ -1,0 +1,45 @@
+import {message, type MessageDescriptor} from '../../../i18n';
+
+export const SHEET_ERRORS: Record<string, MessageDescriptor> = {
+  ConvertationOpenError: message('This file could not be opened. It may be damaged.'),
+  ConvertationOpenLimitError: message('This file is too large for the editor.'),
+  ConvertationOpenFormat: message('The content of this file does not match its extension.'),
+  ConvertationPassword: message('This file is password-protected and could not be opened.'),
+  DirectUrl: message('This spreadsheet could not be reached at its address.'),
+  AutoFilterDataRangeError: message('This range cannot be filtered. Select a block of data, one cell inside it or a whole column, and try again.'),
+  AutoFilterChangeFormatTableError: message('Part of a table cannot be moved. Select the whole table and try again.'),
+  AutoFilterChangeError: message('This would shift cells inside a table on this sheet.'),
+  AutoFilterMoveToHiddenRangeError: message('The range contains filtered cells. Show the filtered rows and try again.'),
+  ChangeFilteredRangeError: message('This changes a filtered range. Remove the filter first.'),
+  LockedAllError: message('Someone else is editing this sheet. Try again in a moment.'),
+  LockedCellPivot: message('Cells inside a pivot table cannot be changed.'),
+  PivotLabledColumns: message('A pivot table needs data organized as a list with a header on each column.'),
+  PivotOverlap: message('A pivot table cannot overlap a table or another pivot table.'),
+  PivotGroup: message('This selection cannot be grouped.'),
+  PivotWithoutUnderlyingData: message('This pivot table was saved without its data. Refresh it to load the data again.'),
+  PivotFieldNameExists: message('A field with this name already exists.'),
+  LocationOrDataRangeError: message('The location or the data range is not valid.'),
+  DataRangeError: message('The selected range is not valid.'),
+  ChangeOnProtectedSheet: message('This cell is on a protected sheet. Remove the protection to change it.'),
+  CannotUseCommandProtectedSheet: message('This command cannot be used on a protected sheet.'),
+  DeleteColumnContainsLockedCell: message('This column contains locked cells on a protected sheet.'),
+  DeleteRowContainsLockedCell: message('This row contains locked cells on a protected sheet.'),
+  PasswordIsNotCorrect: message('The password is incorrect.'),
+  ProtectedRangeByOtherUser: message('Another person protected part of this range.'),
+  MoreOneTypeDataValidate: message('The selection contains more than one type of validation.'),
+  CannotChangeFormulaArray: message('Part of an array formula cannot be changed.'),
+  FrmlWrongCountParentheses: message('The formula has unbalanced parentheses.'),
+  CannotFillRange: message('This range cannot be filled.'),
+  UplImageSize: message('This image is too large.'),
+  ConvertationSaveError: message('The file could not be converted.'),
+  ConvertationTimeout: message('The conversion took too long. Try again.'),
+  DownloadError: message('The download failed.'),
+  CoAuthoringDisconnect: message('The connection to the spreadsheet was lost.'),
+  EditingError: message('The spreadsheet could not be edited. Reload the page.'),
+  NoCritical: message('This action could not be completed.'),
+  MaxChangesSize: message('This change was undone: the spreadsheet holds too many unsaved changes. Close it and open it again to keep editing.'),
+};
+
+export const SILENT_ERRORS = new Set(['No', 'Warning', 'UpdateVersion', 'SessionIdle', 'SessionToken', 'SessionAbsolute']);
+
+export const UNKNOWN_SHEET_ERROR = message('This action could not be completed (:value).');

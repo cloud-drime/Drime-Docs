@@ -1,0 +1,14 @@
+{
+  "product": "ONLYOFFICE Docs Community Edition",
+  "version": "10.0.0",
+  "build": "10.0.0.169",
+  "image": "onlyoffice/documentserver:10.0.0@sha256:ca17889f10b11141cc6441836aebdd2835cf3e1b49681b2fd6e155c94b7850b3",
+  "sources": {
+    "core": "76af764fcb777291098c73728044249b6893af6a",
+    "server": "f9a8df6e7c9aa388c0d525965923c803f4cbc071",
+    "sdkjs": "3679e0375a758d7dc59d31337a45461be3525ed8",
+    "web-apps": "493e500c56ec96ccaa0452ab092cbce23b6dcc2e"
+  },
+  "tag": "v10.0.0.169",
+  "modifications": "None to the code of the Document Server. Drime Docs adds the engine host pages, engine-host/public, which the unmodified Document Server serves at /drime-engine."
+}

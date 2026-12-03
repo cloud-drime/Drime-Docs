@@ -1,0 +1,31 @@
+import {
+  DocumentIcon,
+  DownloadIcon,
+  ImageIcon,
+  InfoCircleIcon,
+  KeyboardIcon,
+  LockIcon,
+  MagicWandIcon,
+  MoreCircleIcon,
+  PaperIcon,
+  PaperPlusIcon,
+  SettingsIcon,
+  UnlockIcon,
+  UploadIcon,
+} from '@drime-docs/icons';
+
+export const icons = {
+  newFile: <PaperPlusIcon size="sm" />,
+  save: <UploadIcon size="sm" />,
+  download: <DownloadIcon size="sm" />,
+  copy: <PaperIcon size="sm" />,
+  info: <InfoCircleIcon size="sm" />,
+  document: <DocumentIcon size="sm" />,
+  image: <ImageIcon size="sm" />,
+  lock: <LockIcon size="sm" />,
+  unlock: <UnlockIcon size="sm" />,
+  settings: <SettingsIcon size="sm" />,
+  keyboard: <KeyboardIcon size="sm" />,
+  autocorrect: <MagicWandIcon size="sm" />,
+  more: <MoreCircleIcon size="sm" />,
+};

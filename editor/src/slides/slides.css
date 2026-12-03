@@ -1,0 +1,16 @@
+[data-slides-editor] .office-document {
+  background-color: transparent;
+  border-width: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+
+[data-slides-stage][data-presenting]:not(:fullscreen) {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background-color: #000;
+}

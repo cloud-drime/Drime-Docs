@@ -1,0 +1,36 @@
+{
+  "name": "drime-docs",
+  "private": true,
+  "description": "A web editor for documents, spreadsheets and presentations, built on the unmodified ONLYOFFICE Docs Community Edition engine.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "workspaces": [
+    "editor",
+    "icons",
+    "demo"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "typecheck": "tsc -p editor && tsc -p icons && tsc -p demo",
+    "lint": "node tools/lint/boundary.mjs && node tools/lint/engine-pin.mjs && eslint",
+    "test:unit": "vitest run",
+    "demo:build": "node demo/build.mjs",
+    "demo": "node demo/serve.mjs",
+    "harness": "node dev/harness/server.mjs",
+    "notices": "node tools/third-party-notices.mjs"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "8.72.2",
+    "eslint": "10.14.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "happy-dom": "21.0.4",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  },
+  "allowScripts": {
+    "esbuild@0.27.7": true
+  }
+}

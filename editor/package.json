@@ -1,0 +1,39 @@
+{
+  "name": "@drime-docs/editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React editors for documents, spreadsheets and presentations, on an unmodified ONLYOFFICE Docs engine.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./legal": "./src/legal.ts",
+    "./styles.css": "./src/styles/index.css",
+    "./tailwind-preset": "./tailwind.preset.cjs"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@drime-docs/icons": "0.1.0"
+  },
+  "dependencies": {
+    "@emoji-mart/data": "1.2.1",
+    "@floating-ui/react": "0.27.19",
+    "@radix-ui/react-dialog": "1.1.15",
+    "@tanstack/react-virtual": "3.13.19",
+    "clsx": "1.2.1",
+    "framer-motion": "10.18.0",
+    "katex": "0.16.47",
+    "react-mentions": "4.4.10"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.9.3",
+    "vitest": "5.1.0"
+  }
+}

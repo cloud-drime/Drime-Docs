@@ -1,0 +1,78 @@
+/*
+ * Copyright (C) 2026 DRIME SAS
+ *
+ * Part of the Drime Docs engine host, a modified version of ONLYOFFICE Docs
+ * Community Edition, based on the original ONLYOFFICE software developed by
+ * Ascensio System SIA. Modified by DRIME SAS in 2026: spreadsheet engine
+ * host page styles.
+ *
+ * This program is a free software product. You can redistribute it and/or
+ * modify it under the terms of the GNU Affero General Public License (AGPL)
+ * version 3 as published by the Free Software Foundation, together with the
+ * additional terms provided in the LICENSE file. It is distributed WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE. See the NOTICE file.
+ *
+ * SPDX-License-Identifier: AGPL-3.0-only
+ */
+
+:root {
+  --strip-row: 44px;
+  --strip-lines: 1;
+  --strip-start: 0px;
+  --strip-end: 0px;
+  --strip-line: 22px;
+  --strip-height: calc(var(--strip-row) + (var(--strip-lines) - 1) * var(--strip-line));
+  --strip-ink: rgb(0, 38, 29);
+  --strip-field: rgb(244, 246, 248);
+  --strip-focus: rgb(86, 225, 108);
+  --strip-divider: rgba(0, 38, 29, 0.08);
+}
+
+#formula-strip {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: var(--strip-height);
+  box-sizing: border-box;
+  padding: 6px var(--strip-end) 6px var(--strip-start);
+  border-bottom: 1px solid var(--strip-divider);
+  overflow: hidden;
+}
+
+#ce-cell-content {
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background: var(--strip-field);
+  box-shadow: inset 0 0 0 0 transparent;
+  overflow: hidden;
+  cursor: text;
+}
+
+#ce-cell-content:focus-within {
+  box-shadow: inset 0 0 0 2px var(--strip-focus);
+}
+
+#ce-scroll-content {
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 100%;
+  padding: 0 12px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  outline: none;
+  color: var(--strip-ink);
+  font: 13px / var(--strip-line) system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  white-space: pre-wrap;
+  word-break: break-word;
+  scrollbar-width: thin;
+}
+
+html.strip-expanded #ce-scroll-content {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+#editor_sdk {
+  inset: var(--strip-height) 0 0 0;
+}
